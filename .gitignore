@@ -1,0 +1,10 @@
+# User-supplied coursework materials and Qt Creator local settings
+/*.docx
+/shipin/
+*.pro.user*
+/build*/
+Makefile*
+.qmake.stash
+debug/
+release/
+__pycache__/
